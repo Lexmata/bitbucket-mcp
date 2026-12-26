@@ -14,7 +14,7 @@ export class SearchAPI {
       {
         search_query,
         ...queryParams,
-      } as Record<string, string | number | undefined>
+      }
     );
   }
 }

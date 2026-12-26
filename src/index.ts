@@ -105,7 +105,7 @@ async function main(): Promise<void> {
       return await resourceHandler.readResource(uri);
     } catch (error) {
       const message = error instanceof Error ? error.message : 'Unknown error';
-      throw new Error(`Failed to read resource: ${message}`);
+      throw new Error(`Failed to read resource: ${message}`, { cause: error });
     }
   });
 

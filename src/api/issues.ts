@@ -16,7 +16,7 @@ export class IssuesAPI {
     const { workspace, repo_slug, ...queryParams } = params;
     return this.client.get<PaginatedResponse<BitbucketIssue>>(
       `/repositories/${workspace}/${repo_slug}/issues`,
-      queryParams as Record<string, string | number | undefined>
+      queryParams
     );
   }
 

@@ -59,7 +59,7 @@ export class CommitsAPI {
   ): Promise<PaginatedResponse<BitbucketCommit>> {
     return this.client.get<PaginatedResponse<BitbucketCommit>>(
       `/repositories/${workspace}/${repo_slug}/pullrequests/${pr_id}/commits`,
-      params as Record<string, string | number | undefined>
+      params
     );
   }
 }
