@@ -52,14 +52,14 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
-    "zod": "^3.22.0"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@commitlint/cli": "^19.0.0",
     "@commitlint/config-conventional": "^19.0.0",
     "@eslint/js": "^10.0.1",
     "@swc-node/register": "^1.9.0",
-    "@swc/cli": "^0.3.12",
+    "@swc/cli": "^0.8.2",
     "@swc/core": "^1.4.0",
     "@types/node": "^20.11.0",
     "eslint": "^10.1.0",
@@ -77,5 +77,10 @@
     "*.{json,md,yml,yaml}": [
       "prettier --write"
     ]
+  },
+  "pnpm": {
+    "overrides": {
+      "@swc/cli>minimatch": "^11.0.26"
+    }
   }
 }

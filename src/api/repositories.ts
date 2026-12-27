@@ -17,7 +17,7 @@ export class RepositoriesAPI {
     const { workspace, ...queryParams } = params;
     return this.client.get<PaginatedResponse<BitbucketRepository>>(
       `/repositories/${workspace}`,
-      queryParams as Record<string, string | number | undefined>
+      queryParams
     );
   }
 
@@ -54,7 +54,7 @@ export class RepositoriesAPI {
     const { workspace, repo_slug, ...queryParams } = params;
     return this.client.get<PaginatedResponse<BitbucketRepository>>(
       `/repositories/${workspace}/${repo_slug}/forks`,
-      queryParams as Record<string, string | number | undefined>
+      queryParams
     );
   }
 

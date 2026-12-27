@@ -16,7 +16,7 @@ export class PipelinesAPI {
     const { workspace, repo_slug, ...queryParams } = params;
     return this.client.get<PaginatedResponse<BitbucketPipeline>>(
       `/repositories/${workspace}/${repo_slug}/pipelines`,
-      queryParams as Record<string, string | number | undefined>
+      queryParams
     );
   }
 

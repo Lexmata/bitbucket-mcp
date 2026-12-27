@@ -16,7 +16,7 @@ export class BranchesAPI {
     const { workspace, repo_slug, ...queryParams } = params;
     return this.client.get<PaginatedResponse<BitbucketBranch>>(
       `/repositories/${workspace}/${repo_slug}/refs/branches`,
-      queryParams as Record<string, string | number | undefined>
+      queryParams
     );
   }
 

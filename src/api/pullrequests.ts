@@ -17,7 +17,7 @@ export class PullRequestsAPI {
     const { workspace, repo_slug, ...queryParams } = params;
     return this.client.get<PaginatedResponse<BitbucketPullRequest>>(
       `/repositories/${workspace}/${repo_slug}/pullrequests`,
-      queryParams as Record<string, string | number | undefined>
+      queryParams
     );
   }
 
@@ -162,7 +162,7 @@ export class PullRequestsAPI {
   ): Promise<PaginatedResponse<BitbucketPRComment>> {
     return this.client.get<PaginatedResponse<BitbucketPRComment>>(
       `/repositories/${workspace}/${repo_slug}/pullrequests/${pr_id}/comments`,
-      params as Record<string, string | number | undefined>
+      params
     );
   }
 

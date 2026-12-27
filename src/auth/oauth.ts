@@ -32,7 +32,7 @@ export class BitbucketOAuth {
     } else {
       // Try to load persisted tokens
       const persisted = loadPersistedTokens();
-      if (persisted && persisted.clientId === config.clientId) {
+      if (persisted?.clientId === config.clientId) {
         console.error('Loaded persisted OAuth tokens');
         this.tokenState = {
           accessToken: persisted.accessToken,
